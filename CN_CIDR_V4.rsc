@@ -1283,7 +1283,13 @@
 :do {add address=49.82.0.0/16 list=CN_CIDR_V4} on-error={}
 :do {add address=49.83.0.0/20 list=CN_CIDR_V4} on-error={}
 :do {add address=49.83.16.0/22 list=CN_CIDR_V4} on-error={}
-:do {add address=49.83.20.0/25 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.0/28 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.16/32 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.18/31 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.20/30 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.24/29 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.32/27 list=CN_CIDR_V4} on-error={}
+:do {add address=49.83.20.64/26 list=CN_CIDR_V4} on-error={}
 :do {add address=49.83.20.128/29 list=CN_CIDR_V4} on-error={}
 :do {add address=49.83.20.136/31 list=CN_CIDR_V4} on-error={}
 :do {add address=49.83.20.139/32 list=CN_CIDR_V4} on-error={}
@@ -1516,6 +1522,7 @@
 :do {add address=61.236.0.0/15 list=CN_CIDR_V4} on-error={}
 :do {add address=61.240.0.0/14 list=CN_CIDR_V4} on-error={}
 :do {add address=61.251.99.184/29 list=CN_CIDR_V4} on-error={}
+:do {add address=62.164.192.0/24 list=CN_CIDR_V4} on-error={}
 :do {add address=62.234.0.0/16 list=CN_CIDR_V4} on-error={}
 :do {add address=63.140.0.0/24 list=CN_CIDR_V4} on-error={}
 :do {add address=63.140.3.0/24 list=CN_CIDR_V4} on-error={}
@@ -5935,7 +5942,6 @@
 :do {add address=151.158.78.0/23 list=CN_CIDR_V4} on-error={}
 :do {add address=151.158.80.0/23 list=CN_CIDR_V4} on-error={}
 :do {add address=151.158.122.0/23 list=CN_CIDR_V4} on-error={}
-:do {add address=151.158.232.0/23 list=CN_CIDR_V4} on-error={}
 :do {add address=151.186.176.147/32 list=CN_CIDR_V4} on-error={}
 :do {add address=152.104.128.0/17 list=CN_CIDR_V4} on-error={}
 :do {add address=152.136.0.0/16 list=CN_CIDR_V4} on-error={}
@@ -6768,6 +6774,7 @@
 :do {add address=196.19.224.0/23 list=CN_CIDR_V4} on-error={}
 :do {add address=196.19.226.0/24 list=CN_CIDR_V4} on-error={}
 :do {add address=196.58.131.0/24 list=CN_CIDR_V4} on-error={}
+:do {add address=196.240.50.0/24 list=CN_CIDR_V4} on-error={}
 :do {add address=198.20.168.16/28 list=CN_CIDR_V4} on-error={}
 :do {add address=198.20.172.16/28 list=CN_CIDR_V4} on-error={}
 :do {add address=198.20.178.32/27 list=CN_CIDR_V4} on-error={}
